@@ -1,0 +1,29 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Diretório de build (caso use)
+dist/
+build/
+
+# Diretórios de cache do sistema
+.cache/
+.tmp/
+
+# Arquivos de configuração locais
+.env
+.env.local
+.env.*.local
+
+# Diretórios de tipos e compilação
+*.tsbuildinfo
+
+# VSCode settings (se estiver usando VSCode)
+.vscode/
+
+# Outros arquivos do sistema
+.DS_Store
